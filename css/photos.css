@@ -30,8 +30,8 @@
 
 figcaption {
     margin-bottom: 18px;
-    font-size: 14px;
-    color: #7e7c7c;
+    font-size: 16px;
+    color: #dedede;
 }
 
 @media only screen and (min-width: 768px) {
