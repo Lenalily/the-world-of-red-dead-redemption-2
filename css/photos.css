@@ -1,0 +1,52 @@
+#row {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 12px;
+    margin-bottom: 25px;
+    
+}
+
+.column {
+    text-align: center;
+    margin-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+}
+
+.column img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    padding-bottom: 5px;
+    display: block;
+}
+
+.column img:hover {
+    transform: scale(1.03);
+    transition: 0.3s ease;
+}
+
+figcaption {
+    margin-bottom: 18px;
+    font-size: 14px;
+    color: #7e7c7c;
+}
+
+@media only screen and (min-width: 768px) {
+    .column {
+        width: 50%;
+        padding: 0 6px;
+    }
+
+        #row {
+            padding: 0 6px;
+        }
+}
+
+    @media only screen and (min-width: 1200px) {
+        .column {
+            max-width:25%;
+        }
+}
