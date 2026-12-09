@@ -45,28 +45,28 @@ main > div > a:focus {
     background-color: #222222;
     color: rgb(255, 255, 255);
     grid-area: area1;
-    text-align: justify;
+    text-align: left;
 }
 
 #container2 {
     background-color: #222222;
     color: rgb(187, 158, 158);
     grid-area: area2;
-    text-align: justify;
+    text-align: left;
 }
 
 #container3 {
     background-color: #222222;
     color: rgb(187, 158, 158);
     grid-area: area3;
-    text-align: justify;
+    text-align: left;
 }
 
 #container4 {
     background-color: #222222;
     color: rgb(187, 158, 158);
     grid-area: area4;
-    text-align: justify;
+    text-align: left;
 }
 
 main {
